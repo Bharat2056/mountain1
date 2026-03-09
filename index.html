@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everest Sunglasses | Modern Premium Eyewear</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3AA6FF',
+                        primaryHover: '#2A8BE0',
+                        contrast: '#081A2B',
+                        contrastHover: '#132C45',
+                        bgWhite: '#FFFFFF',
+                        lightGray: '#F7F9FA'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hide scrollbar for clean horizontal scrolls */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="font-sans text-contrast bg-bgWhite antialiased selection:bg-primary selection:text-white">
+
+    <!-- 1. Promo Announcement Bar -->
+    <div class="bg-contrast text-white text-xs md:text-sm font-medium py-2.5 px-4 text-center tracking-wide relative z-50">
+        <p class="animate-fade-in">🏔️ Summer Sale: Get 20% off all polarized models. <a href="#shop" class="underline decoration-primary underline-offset-4 hover:text-primary transition-colors ml-2">Shop Now</a></p>
+    </div>
+
+    <!-- 2. Sticky Navbar -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Mobile Menu Toggle -->
+                <button class="md:hidden text-contrast hover:text-primary transition-colors" id="mobile-menu-btn">
+                    <i class="ph ph-list text-2xl"></i>
+                </button>
+
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <i class="ph-fill ph-mountains text-primary text-3xl group-hover:scale-110 transition-transform"></i>
+                    <span class="font-bold text-2xl tracking-tight text-contrast">EVEREST</span>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <div class="relative group">
+                        <a href="#shop" class="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1">Shop <i class="ph ph-caret-down text-xs"></i></a>
+                        <!-- Dropdown Mock -->
+                        <div class="absolute top-full left-0 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                            <div class="bg-white border border-gray-100 shadow-xl rounded-lg p-4 w-48 flex flex-col gap-3">
+                                <a href="#" class="text-sm hover:text-primary">All Sunglasses</a>
+                                <a href="#" class="text-sm hover:text-primary">Polarized</a>
+                                <a href="#" class="text-sm hover:text-primary">Blue Light</a>
+                                <a href="#" class="text-sm hover:text-primary">Accessories</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#collections" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors">Collections</a>
+                    <a href="#reviews" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors">Reviews</a>
+                    <a href="#faq" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors">FAQ</a>
+                </div>
+
+                <!-- Icons (Search, Account, Cart) -->
+                <div class="flex items-center space-x-5">
+                    <button class="text-contrast hover:text-primary transition-colors"><i class="ph ph-magnifying-glass text-xl"></i></button>
+                    <button class="hidden sm:block text-contrast hover:text-primary transition-colors"><i class="ph ph-user text-xl"></i></button>
+                    <button class="text-contrast hover:text-primary transition-colors relative group">
+                        <i class="ph ph-shopping-bag text-xl"></i>
+                        <span class="absolute -top-1.5 -right-2 bg-primary text-white text-[10px] font-bold h-4 w-4 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform cart-count">2</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. Conversion Hero Section -->
+    <section class="relative overflow-hidden bg-lightGray pt-16 pb-24 lg:pt-24 lg:pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Text -->
+                <div class="max-w-2xl animate-slide-up">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="flex text-yellow-400 text-sm">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">Over 50,000+ Happy Customers</span>
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-extrabold text-contrast leading-[1.1] mb-6 tracking-tight">
+                        See the world <br/><span class="text-primary">with clarity.</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">
+                        Premium polarized lenses, aerospace-grade frames, and a lifetime warranty. Built for the peaks, designed for the streets.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#shop" class="bg-primary hover:bg-primaryHover text-white px-8 py-4 rounded-md font-bold text-center transition-all duration-300 transform hover:-translate-y-1 shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+                            Shop Men's
+                        </a>
+                        <a href="#shop" class="bg-contrast hover:bg-contrastHover text-white px-8 py-4 rounded-md font-bold text-center transition-all duration-300 transform hover:-translate-y-1 shadow-lg flex items-center justify-center gap-2">
+                            Shop Women's
+                        </a>
+                    </div>
+                    <p class="mt-4 text-sm text-gray-500 flex items-center gap-2">
+                        <i class="ph ph-check-circle text-primary"></i> Try risk-free for 30 days.
+                    </p>
+                </div>
+                <!-- Hero Image -->
+                <div class="relative animate-fade-in delay-200">
+                    <div class="absolute inset-0 bg-primary/10 rounded-3xl transform rotate-3 scale-105 -z-10"></div>
+                    <img src="images/1 (9).png" alt="Person wearing premium sunglasses" class="rounded-3xl shadow-2xl object-cover h-[500px] w-full" />
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-gray-100 flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                        <div class="bg-green-100 p-2 rounded-full"><i class="ph-fill ph-shield-check text-green-600 text-xl"></i></div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-medium">Included</p>
+                            <p class="font-bold text-contrast text-sm">Lifetime Warranty</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Benefits Icons Row -->
+    <section class="border-y border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x-0 md:divide-x divide-gray-100">
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <i class="ph-light ph-truck text-3xl text-primary"></i>
+                    <h4 class="font-bold text-sm text-contrast">Free Shipping</h4>
+                    <p class="text-xs text-gray-500">On all orders over $50</p>
+                </div>
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <i class="ph-light ph-arrow-counter-clockwise text-3xl text-primary"></i>
+                    <h4 class="font-bold text-sm text-contrast">30-Day Returns</h4>
+                    <p class="text-xs text-gray-500">No questions asked</p>
+                </div>
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <i class="ph-light ph-sunglasses text-3xl text-primary"></i>
+                    <h4 class="font-bold text-sm text-contrast">Polarized Lenses</h4>
+                    <p class="text-xs text-gray-500">100% UV400 Protection</p>
+                </div>
+                <div class="flex flex-col items-center gap-2 p-2">
+                    <i class="ph-light ph-medal text-3xl text-primary"></i>
+                    <h4 class="font-bold text-sm text-contrast">Lifetime Warranty</h4>
+                    <p class="text-xs text-gray-500">Built to last a lifetime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 & 6. Product Grid with Filter Sidebar -->
+    <section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="flex flex-col md:flex-row justify-between items-baseline mb-8">
+            <h2 class="text-3xl font-bold text-contrast tracking-tight mb-4 md:mb-0">Shop All Styles</h2>
+            <div class="flex items-center gap-4 text-sm">
+                <span class="text-gray-500">Showing 15 products</span>
+                <select class="border border-gray-200 rounded-md px-3 py-1.5 bg-white text-contrast focus:outline-none focus:border-primary">
+                    <option>Sort by: Best Selling</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest Arrivals</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-10">
+            <!-- 6. Filter Sidebar Mock -->
+            <aside class="w-full lg:w-64 flex-shrink-0 space-y-8">
+                <div>
+                    <h3 class="font-bold text-contrast mb-4 flex justify-between items-center cursor-pointer">Frame Style <i class="ph ph-minus text-gray-400"></i></h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer group"><input type="checkbox" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary accent-primary" checked><span class="text-sm text-gray-600 group-hover:text-contrast transition-colors">Aviator (8)</span></label>
+                        <label class="flex items-center gap-3 cursor-pointer group"><input type="checkbox" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary accent-primary"><span class="text-sm text-gray-600 group-hover:text-contrast transition-colors">Round (5)</span></label>
+                        <label class="flex items-center gap-3 cursor-pointer group"><input type="checkbox" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary accent-primary" checked><span class="text-sm text-gray-600 group-hover:text-contrast transition-colors">Wayfarer (12)</span></label>
+                        <label class="flex items-center gap-3 cursor-pointer group"><input type="checkbox" class="w-4 h-4 text-primary rounded border-gray-300 focus:ring-primary accent-primary"><span class="text-sm text-gray-600 group-hover:text-contrast transition-colors">Sport (4)</span></label>
+                    </div>
+                </div>
+                <div class="border-t border-gray-100 pt-6">
+                    <h3 class="font-bold text-contrast mb-4 flex justify-between items-center cursor-pointer">Frame Color <i class="ph ph-minus text-gray-400"></i></h3>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="w-8 h-8 rounded-full bg-black border border-gray-300 ring-2 ring-offset-2 ring-primary"></button>
+                        <button class="w-8 h-8 rounded-full bg-amber-800 border border-gray-300 hover:scale-110 transition-transform"></button>
+                        <button class="w-8 h-8 rounded-full bg-gray-400 border border-gray-300 hover:scale-110 transition-transform"></button>
+                        <button class="w-8 h-8 rounded-full bg-transparent border-2 border-gray-300 hover:scale-110 transition-transform flex items-center justify-center"><div class="w-full h-0.5 bg-red-500 rotate-45"></div></button>
+                    </div>
+                </div>
+                <div class="border-t border-gray-100 pt-6">
+                    <h3 class="font-bold text-contrast mb-4 flex justify-between items-center cursor-pointer">Price <i class="ph ph-minus text-gray-400"></i></h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="price" class="w-4 h-4 accent-primary"><span class="text-sm text-gray-600">Under $50</span></label>
+                        <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="price" class="w-4 h-4 accent-primary" checked><span class="text-sm text-gray-600">$50 - $100</span></label>
+                        <label class="flex items-center gap-3 cursor-pointer"><input type="radio" name="price" class="w-4 h-4 accent-primary"><span class="text-sm text-gray-600">Over $100</span></label>
+                    </div>
+                </div>
+                <button class="w-full py-3 bg-gray-100 text-contrast font-medium text-sm rounded-md hover:bg-gray-200 transition-colors">Clear Filters</button>
+            </aside>
+
+            <!-- 5. Product Grid (15 Products via JS Injection for cleaner code, mimicking HTML structure) -->
+            <div class="flex-1 grid grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12" id="product-grid">
+                <!-- Products injected via JS below to meet the 15-20 requirement elegantly -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Featured Product Highlight -->
+    <section class="bg-contrast text-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative group">
+                    <img src="images/Closeup_portrait_shot_of_a_stunning_french_woman_w_delpmaspu (1).png" alt="The Alpine Explorer" class="rounded-2xl w-full object-cover aspect-square shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                    <div class="absolute inset-0 ring-1 ring-inset ring-white/10 rounded-2xl pointer-events-none"></div>
+                </div>
+                <div>
+                    <span class="text-primary font-semibold tracking-wider uppercase text-sm mb-3 block">Product Spotlight</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold mb-4">The Alpine Explorer</h2>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="flex text-primary text-sm">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <span class="text-gray-400 text-sm">4.9/5 (1,248 Reviews)</span>
+                    </div>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Engineered for extreme conditions, refined for everyday wear. The Alpine Explorer features polarized, scratch-resistant lenses and a lightweight titanium frame that won't weigh you down.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center gap-3"><i class="ph ph-check-circle text-primary text-xl"></i> <span class="text-gray-200">100% UV400 Polarized Lenses</span></div>
+                        <div class="flex items-center gap-3"><i class="ph ph-check-circle text-primary text-xl"></i> <span class="text-gray-200">Anti-reflective internal coating</span></div>
+                        <div class="flex items-center gap-3"><i class="ph ph-check-circle text-primary text-xl"></i> <span class="text-gray-200">Ultra-lightweight 18g titanium frame</span></div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 items-center bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="flex-1">
+                            <span class="text-sm text-gray-400 line-through">$185.00</span>
+                            <div class="text-3xl font-bold text-white">$145.00</div>
+                        </div>
+                        <button class="w-full sm:w-auto bg-primary hover:bg-primaryHover text-white px-8 py-4 rounded-md font-bold transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105" onclick="alert('Added to cart!')">
+                            <i class="ph ph-shopping-cart text-xl"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Bundle Offer Section -->
+    <section class="py-20 bg-lightGray overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-gray-100 p-8 lg:p-12 relative overflow-hidden">
+                <!-- Background decoration -->
+                <div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <div>
+                        <span class="inline-block bg-primary/10 text-primary font-bold px-3 py-1 rounded-full text-xs mb-4 uppercase tracking-wider">Save 30%</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-contrast mb-4 tracking-tight">The Weekender Kit</h2>
+                        <p class="text-gray-600 mb-8 text-lg">Why choose one when you can have a pair for every occasion? Bundle our top 3 best-sellers and save big.</p>
+                        
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3"><span class="bg-gray-100 text-contrast font-bold w-6 h-6 rounded-full flex items-center justify-center text-xs">1</span> <span class="font-medium">The Summit (Everyday)</span></li>
+                            <li class="flex items-center gap-3"><span class="bg-gray-100 text-contrast font-bold w-6 h-6 rounded-full flex items-center justify-center text-xs">2</span> <span class="font-medium">The Horizon (Driving)</span></li>
+                            <li class="flex items-center gap-3"><span class="bg-gray-100 text-contrast font-bold w-6 h-6 rounded-full flex items-center justify-center text-xs">3</span> <span class="font-medium">The Maverick (Sport)</span></li>
+                        </ul>
+
+                        <div class="flex items-center gap-6">
+                            <div>
+                                <span class="text-gray-400 line-through text-lg">$325</span>
+                                <span class="text-3xl font-bold text-contrast ml-2">$225</span>
+                            </div>
+                            <button class="bg-contrast hover:bg-contrastHover text-white px-8 py-3.5 rounded-md font-bold transition-all shadow-lg hover:-translate-y-1">Claim Bundle</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative h-64 sm:h-80 w-full flex justify-center items-center">
+                        <img src="images/Closeup_portrait_shot_of_a_beautiful_brazilian_wom_delpmaspu (3).png" class="absolute w-40 sm:w-56 rounded-xl shadow-2xl transform -rotate-12 -translate-x-12 sm:-translate-x-20 z-10 hover:z-40 hover:scale-110 transition-transform duration-300 border-4 border-white" alt="Sunglasses 1">
+                        <img src="images/Closeup_portrait_shot_of_a_handsome_italian_man_we_delpmaspu (3).png" class="absolute w-44 sm:w-60 rounded-xl shadow-2xl z-20 hover:scale-110 transition-transform duration-300 border-4 border-white" alt="Sunglasses 2">
+                        <img src="images/A_cool_american_man_wearing_matte_black_flattop_su_delpmaspu.png" class="absolute w-40 sm:w-56 rounded-xl shadow-2xl transform rotate-12 translate-x-12 sm:translate-x-20 z-10 hover:z-40 hover:scale-110 transition-transform duration-300 border-4 border-white" alt="Sunglasses 3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Customer Reviews -->
+    <section id="reviews" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-contrast mb-4">Don't Just Take Our Word For It</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Join thousands of customers who have upgraded their view.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <!-- Review 1 -->
+                <div class="bg-lightGray p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-gray-200 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                    <h4 class="font-bold text-contrast mb-2">Best shades I've ever owned.</h4>
+                    <p class="text-gray-600 text-sm mb-6">"I've worn major designer brands for years, but these blow them out of the water. The clarity of the polarized lenses is insane, and they don't slide down my nose when I sweat."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-primary/20 text-primary font-bold rounded-full flex items-center justify-center">JD</div>
+                        <div>
+                            <p class="font-bold text-sm text-contrast">James D.</p>
+                            <p class="text-xs text-green-600 flex items-center gap-1"><i class="ph-fill ph-seal-check"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-lightGray p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-gray-200 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                    <h4 class="font-bold text-contrast mb-2">Unbeatable value.</h4>
+                    <p class="text-gray-600 text-sm mb-6">"Got the Weekender Kit and I'm thrilled. The quality feels like a $200+ pair of glasses. Customer service was also super responsive when I had a question about shipping."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-pink-100 text-pink-600 font-bold rounded-full flex items-center justify-center">SM</div>
+                        <div>
+                            <p class="font-bold text-sm text-contrast">Sarah M.</p>
+                            <p class="text-xs text-green-600 flex items-center gap-1"><i class="ph-fill ph-seal-check"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-lightGray p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-gray-200 absolute top-6 right-6"></i>
+                    <div class="flex text-yellow-400 mb-4"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i></div>
+                    <h4 class="font-bold text-contrast mb-2">Survived a hiking trip!</h4>
+                    <p class="text-gray-600 text-sm mb-6">"Took the Alpine Explorers to Yosemite. Dropped them on a rock and not a single scratch on the lens. The frame is super light. Deducting half a star because I wish they came in green."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-100 text-blue-600 font-bold rounded-full flex items-center justify-center">MR</div>
+                        <div>
+                            <p class="font-bold text-sm text-contrast">Mike R.</p>
+                            <p class="text-xs text-green-600 flex items-center gap-1"><i class="ph-fill ph-seal-check"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Product Comparison Section -->
+    <section class="py-20 bg-lightGray">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-contrast text-center mb-10">Why We're Different</h2>
+            
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-gray-50 border-b border-gray-200">
+                            <th class="p-6 font-medium text-gray-500 w-1/3">Features</th>
+                            <th class="p-6 font-bold text-primary text-xl w-1/3 bg-primary/5 text-center">Everest</th>
+                            <th class="p-6 font-medium text-gray-500 w-1/3 text-center">Traditional Brands</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="p-6 font-medium text-contrast">Price</td>
+                            <td class="p-6 text-center font-bold text-contrast bg-primary/5">$65 - $95</td>
+                            <td class="p-6 text-center text-gray-500">$150 - $250+</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-medium text-contrast">Polarization</td>
+                            <td class="p-6 text-center text-primary bg-primary/5"><i class="ph-bold ph-check mx-auto text-xl"></i> Included</td>
+                            <td class="p-6 text-center text-gray-500">+$50 Extra</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-medium text-contrast">Materials</td>
+                            <td class="p-6 text-center font-medium text-contrast bg-primary/5">Aerospace Titanium / TR90</td>
+                            <td class="p-6 text-center text-gray-500">Standard Plastic</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-medium text-contrast">Warranty</td>
+                            <td class="p-6 text-center font-medium text-contrast bg-primary/5">Lifetime</td>
+                            <td class="p-6 text-center text-gray-500">1 Year</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-medium text-contrast">Middlemen Markup</td>
+                            <td class="p-6 text-center text-primary bg-primary/5"><i class="ph-bold ph-x mx-auto text-xl"></i> None</td>
+                            <td class="p-6 text-center text-gray-500">Up to 10x</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Video Placeholder Block -->
+    <section class="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden group cursor-pointer">
+        <img src="images/Closeup_portrait_shot_of_a_cool_american_man_weari_delpmaspu.png" alt="Lifestyle Video Thumbnail" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+        <div class="absolute inset-0 bg-contrast/40 group-hover:bg-contrast/30 transition-colors duration-500"></div>
+        
+        <div class="relative z-10 flex flex-col items-center">
+            <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-white/40 shadow-2xl">
+                <i class="ph-fill ph-play text-white text-3xl ml-2"></i>
+            </div>
+            <h2 class="text-white text-3xl md:text-5xl font-bold tracking-tight text-center px-4 shadow-sm">Built for the Journey.</h2>
+        </div>
+    </section>
+
+    <!-- 12. FAQ Accordion -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-contrast text-center mb-10">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-5 text-left font-semibold text-contrast flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors faq-button">
+                        Are all your lenses polarized?
+                        <i class="ph ph-plus text-primary text-xl transition-transform duration-300 icon"></i>
+                    </button>
+                    <div class="px-6 pb-5 text-gray-600 text-sm hidden content">
+                        Yes! We believe polarization shouldn't be an expensive add-on. Every single pair of Everest sunglasses comes with premium 100% UV400 polarized lenses standard.
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-5 text-left font-semibold text-contrast flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors faq-button">
+                        What does the lifetime warranty cover?
+                        <i class="ph ph-plus text-primary text-xl transition-transform duration-300 icon"></i>
+                    </button>
+                    <div class="px-6 pb-5 text-gray-600 text-sm hidden content">
+                        Our lifetime warranty covers any manufacturing defects in materials and workmanship. If your frames break or hardware fails due to normal use, we'll replace them for free. (Note: Lens scratches from everyday wear are not covered).
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-5 text-left font-semibold text-contrast flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors faq-button">
+                        How long does shipping take?
+                        <i class="ph ph-plus text-primary text-xl transition-transform duration-300 icon"></i>
+                    </button>
+                    <div class="px-6 pb-5 text-gray-600 text-sm hidden content">
+                        Standard free shipping within the US takes 3-5 business days. Expedited 2-day shipping is available at checkout for $9.95. International shipping typically takes 7-14 business days.
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden faq-item">
+                    <button class="w-full px-6 py-5 text-left font-semibold text-contrast flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors faq-button">
+                        What is your return policy?
+                        <i class="ph ph-plus text-primary text-xl transition-transform duration-300 icon"></i>
+                    </button>
+                    <div class="px-6 pb-5 text-gray-600 text-sm hidden content">
+                        We offer a risk-free 30-day return policy. If you don't love your glasses, send them back in their original condition within 30 days of receipt for a full refund. We even cover the return shipping cost.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Email Capture CTA -->
+    <section class="py-24 bg-contrast relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Join the Club. Get 15% Off.</h2>
+            <p class="text-gray-400 mb-10 text-lg">Sign up for early access to drops, exclusive sales, and a welcome discount.</p>
+            
+            <form class="flex flex-col sm:flex-row max-w-lg mx-auto gap-3" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                <input type="email" placeholder="Enter your email address" required class="flex-1 px-5 py-4 rounded-md focus:outline-none focus:ring-2 focus:ring-primary text-contrast bg-white">
+                <button type="submit" class="bg-primary hover:bg-primaryHover text-white px-8 py-4 rounded-md font-bold transition-colors whitespace-nowrap">Subscribe</button>
+            </form>
+            <p class="text-xs text-gray-500 mt-4">By subscribing, you agree to our Terms of Service & Privacy Policy.</p>
+        </div>
+    </section>
+
+    <!-- 14. Large Ecommerce Footer -->
+    <footer class="bg-[#040C14] text-gray-400 py-16 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 mb-16">
+                
+                <!-- Brand Col -->
+                <div class="lg:col-span-2">
+                    <a href="#" class="flex items-center gap-2 mb-6 group text-white">
+                        <i class="ph-fill ph-mountains text-primary text-3xl group-hover:scale-110 transition-transform"></i>
+                        <span class="font-bold text-2xl tracking-tight">EVEREST</span>
+                    </a>
+                    <p class="text-sm mb-6 max-w-xs leading-relaxed">
+                        Premium eyewear designed for those who demand clarity, durability, and style without the designer markup.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="ph-fill ph-instagram-logo text-xl"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="ph-fill ph-tiktok-logo text-xl"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="ph-fill ph-facebook-logo text-xl"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="ph-fill ph-x-logo text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links Col 1 -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wide">Shop</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-primary transition-colors">All Sunglasses</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Men's</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Women's</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Polarized</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Col 2 -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wide">Support</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-primary transition-colors">Help Center / FAQ</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Track Order</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Returns & Exchanges</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Warranty Claim</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Col 3 -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wide">About</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-primary transition-colors">Our Story</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Wholesale</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 gap-4">
+                <p class="text-xs">© 2026 Everest Eyewear. All rights reserved.</p>
+                
+                <div class="flex gap-4 text-xs">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+
+                <!-- Payment Icons Mock -->
+                <div class="flex gap-2">
+                    <div class="w-10 h-6 bg-white/10 rounded border border-white/20 flex items-center justify-center"><i class="ph-fill ph-credit-card text-white"></i></div>
+                    <div class="w-10 h-6 bg-white/10 rounded border border-white/20 flex items-center justify-center text-xs font-bold text-white">Pay</div>
+                    <div class="w-10 h-6 bg-white/10 rounded border border-white/20 flex items-center justify-center"><i class="ph-fill ph-paypal-logo text-white"></i></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAYS & MODALS -->
+    
+    <!-- Cart Drawer -->
+    <div id="cart-drawer-bg" class="fixed inset-0 bg-contrast/50 backdrop-blur-sm z-[60] hidden transition-opacity" onclick="toggleCartDrawer()"></div>
+    <div id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:w-96 bg-lightGray z-[70] shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-6 bg-white flex justify-between items-center border-b border-gray-100">
+            <h2 class="text-xl font-bold text-contrast flex items-center gap-2"><i class="ph ph-shopping-cart text-primary"></i> Your Cart</h2>
+            <button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-contrast transition-colors"><i class="ph ph-x text-2xl"></i></button>
+        </div>
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="p-6 bg-white border-t border-gray-100 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+            <div class="flex justify-between items-center mb-4 text-contrast font-bold text-lg">
+                <span>Subtotal</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <p class="text-xs text-gray-500 mb-4 text-center">Shipping & taxes calculated at checkout.</p>
+            <button onclick="toggleCheckout()" class="w-full bg-primary hover:bg-primaryHover text-white py-4 rounded-md font-bold text-lg transition-colors flex justify-center items-center gap-2 shadow-lg shadow-primary/30">
+                Proceed to Checkout <i class="ph-bold ph-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Fullscreen Checkout -->
+    <div id="checkout-fullscreen" class="fixed inset-0 bg-white z-[100] hidden flex-col overflow-y-auto">
+        <div class="bg-contrast text-white p-4 flex items-center sticky top-0 z-10">
+            <button onclick="toggleCheckout()" class="text-white/80 hover:text-white flex items-center gap-2 text-sm font-medium transition-colors"><i class="ph ph-arrow-left text-xl"></i> Back to Cart</button>
+            <div class="mx-auto font-bold text-xl tracking-wide flex items-center gap-2"><i class="ph-fill ph-mountains text-primary"></i> EVEREST CHECKOUT</div>
+            <div class="w-24"></div> <!-- Spacer for centering -->
+        </div>
+        <div class="flex-1 max-w-5xl mx-auto w-full p-6 lg:p-12 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-2xl font-bold text-contrast mb-6 flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm">1</span> Contact Information</h2>
+                <div class="space-y-4 mb-10">
+                    <input type="email" placeholder="Email Address" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                </div>
+                <h2 class="text-2xl font-bold text-contrast mb-6 flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm">2</span> Shipping Address</h2>
+                <div class="space-y-4 mb-10">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="First Name" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                        <input type="text" placeholder="Last Name" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <input type="text" placeholder="Address" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="City" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                        <input type="text" placeholder="Postal Code" class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                </div>
+                <h2 class="text-2xl font-bold text-contrast mb-6 flex items-center gap-2"><span class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm">3</span> Payment</h2>
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-200 flex flex-col items-center justify-center text-center gap-3">
+                    <i class="ph ph-credit-card text-5xl text-gray-300"></i>
+                    <p class="text-gray-500 text-sm">This is a frontend demo store.<br>No actual payment details are required.</p>
+                </div>
+            </div>
+            <div>
+                <div class="bg-lightGray p-8 rounded-xl h-fit border border-gray-100 sticky top-24">
+                    <h3 class="text-lg font-bold text-contrast mb-6">Order Summary</h3>
+                    <div class="space-y-4 mb-6" id="checkout-items-summary">
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="border-t border-gray-200 pt-6 space-y-3 mb-6">
+                        <div class="flex justify-between text-sm text-gray-600">
+                            <span>Subtotal</span>
+                            <span id="checkout-subtotal">$0.00</span>
+                        </div>
+                        <div class="flex justify-between text-sm text-gray-600">
+                            <span>Shipping</span>
+                            <span class="text-green-600 font-medium">Free</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center text-2xl font-bold text-contrast mb-8 border-t border-gray-200 pt-6">
+                        <span>Total</span>
+                        <span id="checkout-total">$0.00</span>
+                    </div>
+                    <button onclick="alert('Demo order placed successfully! Check your email for confirmation.'); toggleCheckout();" class="w-full bg-contrast hover:bg-contrastHover text-white py-4 rounded-md font-bold text-lg transition-all shadow-xl hover:-translate-y-1">Place Secure Order</button>
+                    <div class="mt-4 flex items-center justify-center gap-2 text-xs text-gray-400">
+                        <i class="ph-fill ph-lock-key"></i> Encrypted Secure Checkout
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Popup -->
+    <div id="newsletter-modal" class="fixed inset-0 bg-contrast/80 backdrop-blur-sm z-[110] flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500 p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full overflow-hidden relative flex flex-col sm:flex-row">
+            <button onclick="closeNewsletter()" class="absolute top-4 right-4 text-gray-400 hover:text-contrast z-10 bg-white/80 rounded-full p-1.5 transition-colors"><i class="ph ph-x text-xl"></i></button>
+            <div class="hidden sm:block sm:w-2/5 bg-cover bg-center" style="background-image: url('images/Photorealistic_closeup_street_fashion_portrait_of__delpmaspu (2).png')"></div>
+            <div class="p-8 sm:w-3/5 text-center sm:text-left flex flex-col justify-center py-12">
+                <span class="text-primary font-bold text-xs uppercase tracking-wider mb-2 flex items-center justify-center sm:justify-start gap-1"><i class="ph-fill ph-sparkle"></i> Early Access</span>
+                <h3 class="text-3xl font-bold text-contrast mb-3 tracking-tight">Unlock 15% Off</h3>
+                <p class="text-gray-500 text-sm mb-6 leading-relaxed">Join the Everest Club for exclusive discounts, early product drops, and styling tips.</p>
+                <form onsubmit="event.preventDefault(); alert('Subscribed successfully! Your code is WELCOME15'); closeNewsletter();" class="flex flex-col gap-3">
+                    <input type="email" placeholder="Enter your email address" required class="w-full p-3.5 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary text-sm bg-gray-50">
+                    <button type="submit" class="w-full bg-primary hover:bg-primaryHover text-white py-3.5 rounded-md font-bold transition-colors">Get My Discount</button>
+                </form>
+                <button onclick="closeNewsletter()" class="text-xs text-gray-400 mt-5 hover:text-contrast hover:underline transition-colors">No thanks, I prefer paying full price.</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div class="fixed bottom-6 right-6 z-[90] flex flex-col items-end gap-4">
+        <!-- Chat Window -->
+        <div id="chat-window" class="hidden bg-white w-80 rounded-2xl shadow-2xl border border-gray-100 overflow-hidden flex-col origin-bottom-right transition-all">
+            <div class="bg-contrast text-white p-4 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100&q=80" class="w-10 h-10 rounded-full border-2 border-white/20 object-cover" alt="Support Agent">
+                        <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-contrast rounded-full"></span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Everest Support</h4>
+                        <p class="text-[10px] text-white/70 flex items-center gap-1"><i class="ph-fill ph-clock"></i> Replies in under 5 mins</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white/70 hover:text-white"><i class="ph ph-x text-lg"></i></button>
+            </div>
+            <div class="h-64 bg-lightGray p-4 overflow-y-auto flex flex-col gap-3">
+                <div class="text-center text-xs text-gray-400 my-2">Today at 9:42 AM</div>
+                <div class="bg-white p-3.5 rounded-2xl rounded-tl-sm text-sm text-gray-700 shadow-sm self-start max-w-[85%] border border-gray-100">
+                    Hi there! 👋 Welcome to Everest. I'm Sarah. Let me know if you need help picking the perfect pair of shades or checking an order!
+                </div>
+            </div>
+            <div class="p-3 bg-white border-t border-gray-100">
+                <form class="flex items-center gap-2" onsubmit="event.preventDefault(); alert('Chat message sent! (Demo mode)'); this.reset();">
+                    <input type="text" placeholder="Type a message..." class="flex-1 bg-gray-50 border border-gray-200 rounded-full px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                    <button type="submit" class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primaryHover transition-colors shrink-0"><i class="ph-fill ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <!-- Chat Button -->
+        <button onclick="toggleChat()" class="w-14 h-14 bg-contrast hover:bg-primary text-white rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 relative">
+            <i class="ph-fill ph-chat-circle-text text-2xl"></i>
+            <span class="absolute top-0 right-0 w-3.5 h-3.5 bg-red-500 border-2 border-white rounded-full animate-pulse"></span>
+        </button>
+    </div>
+
+    <!-- Search Modal -->
+    <div id="search-modal" class="fixed inset-0 bg-white/95 backdrop-blur z-[100] hidden overflow-y-auto">
+        <div class="max-w-4xl mx-auto px-4 py-10 relative">
+            <button onclick="toggleSearch()" class="absolute top-6 right-4 text-gray-400 hover:text-contrast text-3xl transition-colors"><i class="ph ph-x"></i></button>
+            <div class="relative mt-12 md:mt-20">
+                <i class="ph ph-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-2xl md:text-3xl text-gray-400"></i>
+                <input type="text" id="search-input" placeholder="Search products, styles, or collections..." class="w-full text-xl md:text-3xl bg-transparent border-b-2 border-gray-200 py-6 pl-14 pr-12 focus:outline-none focus:border-primary text-contrast font-bold placeholder-gray-300 transition-colors">
+            </div>
+            <div class="mt-12 grid md:grid-cols-2 gap-10">
+                <div>
+                    <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Trending Searches</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-full text-sm font-medium transition-colors text-contrast">Polarized Aviators</button>
+                        <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-full text-sm font-medium transition-colors text-contrast">The Alpine Explorer</button>
+                        <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-full text-sm font-medium transition-colors text-contrast">Blue Light Glasses</button>
+                        <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-full text-sm font-medium transition-colors text-contrast">Gift Cards</button>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Suggested Products</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 group cursor-pointer bg-gray-50 hover:bg-gray-100 p-2 rounded-lg transition-colors" onclick="toggleSearch(); window.location.hash='#shop';">
+                            <img src="images/WhatsApp Image 2026-02-17 at 10.08.20 PM.jpeg" class="w-16 h-16 rounded-md object-cover" alt="The Summit">
+                            <div>
+                                <h5 class="font-bold text-contrast group-hover:text-primary transition-colors">The Summit</h5>
+                                <p class="text-sm text-gray-500">$95.00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group cursor-pointer bg-gray-50 hover:bg-gray-100 p-2 rounded-lg transition-colors" onclick="toggleSearch(); window.location.hash='#shop';">
+                            <img src="images/WhatsApp Image 2026-02-17 at 10.08.23 PM (1).jpeg" class="w-16 h-16 rounded-md object-cover" alt="The Horizon">
+                            <div>
+                                <h5 class="font-bold text-contrast group-hover:text-primary transition-colors">The Horizon</h5>
+                                <p class="text-sm text-gray-500">$85.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profile-modal" class="fixed inset-0 bg-contrast/60 backdrop-blur-sm z-[100] hidden flex items-center justify-center p-4" onclick="if(event.target === this) toggleProfile()">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-sm w-full p-8 relative transform scale-95 transition-transform duration-300">
+            <button onclick="toggleProfile()" class="absolute top-5 right-5 text-gray-400 hover:text-contrast transition-colors"><i class="ph ph-x text-xl"></i></button>
+            <div class="text-center mb-8">
+                <div class="w-16 h-16 bg-primary/10 text-primary rounded-full flex items-center justify-center mx-auto mb-4"><i class="ph-fill ph-user text-3xl"></i></div>
+                <h3 class="text-2xl font-bold text-contrast">Welcome Back</h3>
+                <p class="text-sm text-gray-500 mt-1">Sign in to access your orders and saved items.</p>
+            </div>
+            <form onsubmit="event.preventDefault(); alert('Logged in successfully! (Demo)'); toggleProfile();" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 mb-1">Email Address</label>
+                    <input type="email" required class="w-full p-3 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary bg-gray-50">
+                </div>
+                <div>
+                    <div class="flex justify-between items-center mb-1">
+                        <label class="block text-xs font-bold text-gray-700">Password</label>
+                        <a href="#" class="text-xs text-primary font-medium hover:underline">Forgot?</a>
+                    </div>
+                    <input type="password" required class="w-full p-3 border border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-primary bg-gray-50">
+                </div>
+                <button type="submit" class="w-full bg-contrast hover:bg-contrastHover text-white py-3.5 rounded-md font-bold transition-colors mt-4 shadow-lg flex items-center justify-center gap-2">Sign In <i class="ph-bold ph-arrow-right"></i></button>
+            </form>
+            <div class="mt-6 border-t border-gray-100 pt-6 text-center">
+                <p class="text-sm text-gray-500">Don't have an account? <a href="#" class="text-primary font-bold hover:underline">Create one</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // 1. Navbar Sticky & Scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // 2. FAQ Accordion Logic
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const button = item.querySelector('.faq-button');
+            const content = item.querySelector('.content');
+            const icon = item.querySelector('.icon');
+
+            button.addEventListener('click', () => {
+                const isOpen = !content.classList.contains('hidden');
+                
+                // Close all others
+                faqItems.forEach(otherItem => {
+                    otherItem.querySelector('.content').classList.add('hidden');
+                    otherItem.querySelector('.icon').style.transform = 'rotate(0deg)';
+                });
+
+                if (!isOpen) {
+                    content.classList.remove('hidden');
+                    icon.style.transform = 'rotate(45deg)';
+                }
+            });
+        });
+
+        // 3. Populate Product Grid (Injecting 15 items dynamically to keep HTML clean while fulfilling requirements)
+        const productGrid = document.getElementById('product-grid');
+        
+        // Mock product data leveraging Unsplash
+        const products = [
+            { name: "The Summit", price: 95, compare: 135, rating: 128, img: "images/Photorealistic_closeup_street_fashion_portrait_of__delpmaspu (1).png", tag: "Best Seller" },
+            { name: "The Horizon", price: 85, compare: 120, rating: 84, img: "images/Closeup_portrait_shot_of_a_stunning_french_woman_w_delpmaspu (4).png" },
+            { name: "The Maverick", price: 110, compare: 150, rating: 256, img: "images/A_beautiful_mexican_girl_wearing_this_excat_sungla_delpmaspu (5).png", tag: "New" },
+            { name: "The Cruiser", price: 75, compare: 110, rating: 42, img: "images/In_the_street_of_new_york__2k_delpmaspu.png" },
+            { name: "The Nomad", price: 95, compare: 130, rating: 19, img: "images/Closeup_portrait_shot_of_a_beautiful_brazilian_wom_delpmaspu.png" },
+            { name: "The Ridge", price: 125, compare: 175, rating: 312, img: "images/Closeup_portrait_shot_of_a_stunning_french_woman_w_delpmaspu (3).png", tag: "Polarized+" },
+            { name: "The Oasis", price: 85, compare: 120, rating: 67, img: "images/Closeup_portrait_shot_of_a_handsome_italian_man_we_delpmaspu (1).png" },
+            { name: "The Drifter", price: 65, compare: 95, rating: 11, img: "images/Ultrarealistic_portrait_shot_of_the_man_wearing_a__delpmaspu (2).png" },
+            { name: "The Canyon", price: 105, compare: 145, rating: 89, img: "images/Closeup_portrait_shot_of_a_cool_american_man_weari_delpmaspu (1).png" },
+            { name: "The Velocity", price: 115, compare: 160, rating: 45, img: "images/A_cool_american_man_wearing_matte_black_flattop_su_delpmaspu.png", tag: "Sport" },
+            { name: "The Echo", price: 80, compare: 115, rating: 22, img: "images/A_beautiful_mexican_girl_wearing_this_excat_sungla_delpmaspu (4).png" },
+            { name: "The Marina", price: 90, compare: 125, rating: 156, img: "images/Closeup_portrait_shot_of_a_stunning_french_woman_w_delpmaspu (1).png" },
+            { name: "The Voyager", price: 100, compare: 140, rating: 73, img: "images/Closeup_portrait_shot_of_a_handsome_italian_man_we_delpmaspu (5).png" },
+            { name: "The Zephyr", price: 85, compare: 120, rating: 38, img: "images/A_beautiful_mexican_girl_wearing_this_excat_sungla_delpmaspu (2).png" },
+            { name: "The Eclipse", price: 135, compare: 190, rating: 412, img: "images/A_beautiful_american_girl_wearing_this_excat_sungl_delpmaspu (3).png", tag: "Premium" }
+        ];
+
+        let html = '';
+        products.forEach(p => {
+            const tagHtml = p.tag ? `<div class="absolute top-3 left-3 bg-white text-contrast text-[10px] font-bold px-2 py-1 rounded shadow-sm uppercase tracking-wide z-10">${p.tag}</div>` : '';
+            
+            html += `
+                <div class="group relative flex flex-col gap-3">
+                    <div class="relative aspect-[4/5] overflow-hidden bg-gray-100 rounded-xl cursor-pointer">
+                        ${tagHtml}
+                        <img src="${p.img}" alt="${p.name}" loading="lazy" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" />
+                        
+                        <!-- Quick Add overlay -->
+                        <div class="absolute inset-x-0 bottom-0 p-4 translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                            <button class="w-full bg-white/90 backdrop-blur text-contrast py-3 rounded-md font-bold hover:bg-primary hover:text-white transition-colors shadow-lg add-to-cart-btn" onclick="addToCart(event)">Quick Add</button>
+                        </div>
+                    </div>
+                    
+                    <div class="px-1">
+                        <!-- Rating -->
+                        <div class="flex text-yellow-400 text-xs mb-1 items-center gap-1">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            <span class="text-gray-400 ml-1">(${p.rating})</span>
+                        </div>
+                        
+                        <!-- Title -->
+                        <h3 class="font-semibold text-contrast text-sm hover:text-primary cursor-pointer transition-colors">${p.name}</h3>
+                        
+                        <!-- Price -->
+                        <div class="flex gap-2 items-center mt-1">
+                            <span class="text-contrast font-bold text-sm">$${p.price}</span>
+                            <span class="text-gray-400 line-through text-xs">$${p.compare}</span>
+                        </div>
+                        
+                        <!-- Variants Mock -->
+                        <div class="flex gap-1.5 mt-3">
+                            <div class="w-4 h-4 rounded-full bg-black border border-gray-300 ring-1 ring-offset-1 ring-transparent hover:ring-gray-400 cursor-pointer transition-all"></div>
+                            <div class="w-4 h-4 rounded-full bg-[#8B5A2B] border border-gray-300 ring-1 ring-offset-1 ring-transparent hover:ring-gray-400 cursor-pointer transition-all"></div>
+                            <div class="w-4 h-4 rounded-full bg-gray-200 border border-gray-300 ring-1 ring-offset-1 ring-transparent hover:ring-gray-400 cursor-pointer transition-all"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+        
+        productGrid.innerHTML = html;
+
+        // 4. State & Interactive Logic Updates
+        let cart = [
+            { name: "The Summit", price: 95, qty: 1, img: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80" },
+            { name: "The Horizon", price: 85, qty: 1, img: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80" }
+        ];
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const totalEl = document.getElementById('cart-total');
+            const checkoutTotal = document.getElementById('checkout-total');
+            const checkoutSubtotal = document.getElementById('checkout-subtotal');
+            const checkoutSummary = document.getElementById('checkout-items-summary');
+            const cartBadges = document.querySelectorAll('.cart-count');
+            
+            let html = '';
+            let checkoutHtml = '';
+            let total = 0;
+            let count = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price * item.qty;
+                count += item.qty;
+                
+                // Sidebar Cart HTML
+                html += `
+                    <div class="flex gap-4 items-center bg-white p-3 rounded-lg border border-gray-100 shadow-sm relative group">
+                        <img src="${item.img}" class="w-20 h-20 object-cover rounded-md bg-gray-50" alt="${item.name}">
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-contrast">${item.name}</h4>
+                            <p class="text-primary font-semibold text-sm mt-0.5">$${item.price}</p>
+                            <div class="flex items-center gap-3 mt-2">
+                                <button onclick="updateQty(${index}, -1)" class="w-7 h-7 flex items-center justify-center border border-gray-200 rounded-full text-gray-600 hover:bg-gray-100 transition-colors"><i class="ph ph-minus text-xs"></i></button>
+                                <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                                <button onclick="updateQty(${index}, 1)" class="w-7 h-7 flex items-center justify-center border border-gray-200 rounded-full text-gray-600 hover:bg-gray-100 transition-colors"><i class="ph ph-plus text-xs"></i></button>
+                            </div>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="absolute top-3 right-3 text-gray-300 hover:text-red-500 transition-colors bg-white rounded-full p-1"><i class="ph-fill ph-trash text-lg"></i></button>
+                    </div>
+                `;
+
+                // Checkout Summary HTML
+                checkoutHtml += `
+                    <div class="flex gap-4 items-center mb-4 last:mb-0">
+                        <div class="relative">
+                            <img src="${item.img}" class="w-16 h-16 object-cover rounded-md border border-gray-200" alt="${item.name}">
+                            <span class="absolute -top-2 -right-2 bg-gray-500 text-white w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold">${item.qty}</span>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-contrast">${item.name}</h4>
+                        </div>
+                        <span class="font-medium text-contrast text-sm">$${(item.price * item.qty).toFixed(2)}</span>
+                    </div>
+                `;
+            });
+
+            if(cart.length === 0) {
+                html = '<div class="text-center text-gray-500 py-10 flex flex-col items-center"><i class="ph ph-shopping-cart text-4xl mb-3 text-gray-300"></i><p>Your cart is empty.</p></div>';
+                checkoutHtml = '<p class="text-sm text-gray-500 border-b border-gray-200 pb-4">No items in your cart.</p>';
+            }
+
+            // Update DOM elements
+            if(container) container.innerHTML = html;
+            if(checkoutSummary) checkoutSummary.innerHTML = checkoutHtml;
+            
+            const totalStr = '$' + total.toFixed(2);
+            if(totalEl) totalEl.innerText = totalStr;
+            if(checkoutTotal) checkoutTotal.innerText = totalStr;
+            if(checkoutSubtotal) checkoutSubtotal.innerText = totalStr;
+            
+            cartBadges.forEach(b => {
+                b.innerText = count;
+                if(count > 0) b.classList.remove('hidden');
+                else b.classList.add('hidden');
+            });
+        }
+
+        window.updateQty = function(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) cart.splice(index, 1);
+            renderCart();
+        }
+        
+        window.removeFromCart = function(index) {
+            cart.splice(index, 1);
+            renderCart();
+        }
+
+        window.addToCart = function(e, name, price, img) {
+            if(e) e.preventDefault();
+            
+            // Visual feedback on the button itself if triggered by an event
+            if(e && e.currentTarget) {
+                const btn = e.currentTarget;
+                const originalHtml = btn.innerHTML;
+                
+                // Add success state
+                btn.innerHTML = '<i class="ph-bold ph-check text-xl"></i>';
+                btn.classList.add('bg-green-500', 'text-white', 'border-green-500', 'scale-110');
+                btn.classList.remove('bg-white', 'bg-white/95', 'text-contrast');
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalHtml;
+                    btn.classList.remove('bg-green-500', 'text-white', 'border-green-500', 'scale-110');
+                    btn.classList.add('bg-white', 'bg-white/95', 'text-contrast');
+                }, 1500);
+            }
+
+            // Update cart array
+            const existing = cart.find(i => i.name === name);
+            if(existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ name, price, img, qty: 1 });
+            }
+            renderCart();
+            
+            // Open drawer automatically
+            toggleCartDrawer(true);
+        }
+
+        // --- Modals & Overlays Logic ---
+
+        window.toggleCartDrawer = function(forceOpen = false) {
+            const drawerBg = document.getElementById('cart-drawer-bg');
+            const drawer = document.getElementById('cart-drawer');
+            
+            // Safe guard against missing HTML elements
+            if (!drawerBg || !drawer) return; 
+
+            if(forceOpen || drawerBg.classList.contains('hidden')) {
+                drawerBg.classList.remove('hidden');
+                setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
+            } else {
+                drawer.classList.add('translate-x-full');
+                setTimeout(() => drawerBg.classList.add('hidden'), 300);
+            }
+        }
+
+        window.toggleCheckout = function() {
+            const checkout = document.getElementById('checkout-fullscreen');
+            if (!checkout) return;
+
+            if(checkout.classList.contains('hidden')) {
+                // hide cart first
+                const drawerBg = document.getElementById('cart-drawer-bg');
+                const drawer = document.getElementById('cart-drawer');
+                if (drawer) drawer.classList.add('translate-x-full');
+                if (drawerBg) drawerBg.classList.add('hidden');
+                
+                checkout.classList.remove('hidden');
+                checkout.classList.add('flex');
+                document.body.classList.add('overflow-hidden'); // stop background scrolling
+            } else {
+                checkout.classList.add('hidden');
+                checkout.classList.remove('flex');
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        window.toggleSearch = function() {
+            const modal = document.getElementById('search-modal');
+            if (!modal) return;
+            
+            modal.classList.toggle('hidden');
+            if(!modal.classList.contains('hidden')) {
+                document.body.classList.add('overflow-hidden');
+                setTimeout(() => {
+                    const input = document.getElementById('search-input');
+                    if (input) input.focus();
+                }, 100);
+            } else {
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        window.toggleProfile = function() {
+            const modal = document.getElementById('profile-modal');
+            if (!modal) return;
+            
+            const inner = modal.querySelector('div');
+            
+            if(modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                setTimeout(() => inner.classList.remove('scale-95'), 10);
+            } else {
+                inner.classList.add('scale-95');
+                setTimeout(() => modal.classList.add('hidden'), 300);
+            }
+        }
+
+        window.toggleChat = function() {
+            const chatWindow = document.getElementById('chat-window');
+            if (!chatWindow) return;
+            
+            if(chatWindow.classList.contains('hidden')) {
+                chatWindow.classList.remove('hidden');
+                chatWindow.classList.add('flex');
+            } else {
+                chatWindow.classList.add('hidden');
+                chatWindow.classList.remove('flex');
+            }
+        }
+
+        window.closeNewsletter = function() {
+            const modal = document.getElementById('newsletter-modal');
+            if (modal) {
+                modal.classList.add('opacity-0', 'pointer-events-none');
+            }
+            // Prevent scrolling on body
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        // Initialization
+        renderCart();
+
+        // Trigger newsletter popup slightly after page load to mimic exit-intent/delayed load
+        setTimeout(() => {
+            const modal = document.getElementById('newsletter-modal');
+            if (modal) {
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+                document.body.classList.add('overflow-hidden');
+            }
+        }, 4000);
+
+    </script>
+</body>
+</html>
